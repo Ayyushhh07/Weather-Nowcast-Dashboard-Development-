@@ -1,6 +1,4 @@
 # Weather-Nowcast-Dashboard-Development- 
-# IMD Taluka-Level Nowcast Alert System
-
 This project was developed to support the **India Meteorological Department (IMD)** in issuing **real-time weather nowcast alerts** at the **taluka level**.  
 It provides a digital dashboard that automates alert creation, reduces manual workload, and ensures precise dissemination of warnings.
 
