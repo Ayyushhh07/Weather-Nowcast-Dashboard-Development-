@@ -35,6 +35,20 @@ The system introduces a **digital dashboard** and **automated workflows** that d
 - **Faster Public Response**: Local communities receive alerts in their own language, enabling quicker preparedness.  
 
 ---
+## Outputs
+
+### Dashboard View
+
+
+https://github.com/user-attachments/assets/edd5c783-565a-4386-9abb-dd0e32b7fab8
+
+
+
+---
+### Auto-Generated Report
+https://github.com/user-attachments/assets/f383b36d-a89c-47e2-af00-5211c1cefff5
+
+
 
 ## Shaping the Future of IMD
 
